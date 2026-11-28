@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>استودیو مارکتینگ دیجیتال | رشد کسب‌وکار</title>
+<style>
+:root{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#888}
+body.light{--bg:#fafafa;--fg:#111;--muted:#555}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,Tahoma;background:var(--bg);color:var(--fg);line-height:1.7}
+.container{max-width:960px;margin:auto;padding:2rem 1.5rem}
+.hero{text-align:center;padding:5rem 0}
+h1{font-size:2.8rem}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin:2rem 0}
+.card{border:1px solid #333;padding:1.5rem;border-radius:8px}
+.btn{background:var(--fg);color:var(--bg);padding:.9rem 2rem;text-decoration:none;border-radius:4px;font-weight:600;display:inline-block}
+</style>
+</head>
+<body>
+<div class="container">
+<header style="display:flex;justify-content:space-between;align-items:center"><strong>استودیو مارکت</strong><button id="t" style="background:none;border:1px solid;color:inherit;padding:.4rem .8rem;border-radius:4px">روشن</button></header>
+<section class="hero">
+<h1>رشد کسب‌وکار شما با مارکتینگ دیجیتال</h1>
+<p>سئو، تبلیغات، محتوا و استراتژی — متخصص بازار ایران</p>
+<a href="#contact" class="btn" style="margin-top:1.5rem">مشاوره رایگان</a>
+</section>
+<section>
+<h2>خدمات ما</h2>
+<div class="services">
+<div class="card"><h3>سئو فارسی</h3><p>بهینه‌سازی برای گوگل و کلمات محلی</p></div>
+<div class="card"><h3>تبلیغات هدفمند</h3><p>کمپین در اینستاگرام و گوگل</p></div>
+<div class="card"><h3>تولید محتوا</h3><p>ویدیو، پست و مقاله تخصصی</p></div>
+</div>
+</section>
+<section id="contact" style="text-align:center;padding:2rem 0">
+<h2>شروع همکاری</h2>
+<p>تماس: info@marketingstudio.ir | تلفن: ۰۲۱-۹۱۰۹۱۲۳۴</p>
+</section>
+<footer style="text-align:center;padding:2rem;color:var(--muted)">&copy; ۱۴۰۵ استودیو مارکتینگ دیجیتال</footer>
+</div>
+<script>document.getElementById('t').onclick=function(){document.body.classList.toggle('light');this.textContent=document.body.classList.contains('light')?'تیره':'روشن'}</script>
+</body>
+</html>
